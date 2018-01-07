@@ -46,4 +46,4 @@ Enter a shell command to open the editor, then close preferences.
 
 - `gvim -f` opens GUI version of the [**Vim**](https://vim.sourceforge.io/) editor (**gVim**).
 - `gvim -f -c 'set ft=markdown'` opens **gVim** and sets `markdown` filetype.
-- `gedit +` - opens **Gedit** and moves cursor to the last line.
+- `gedit +` opens **Gedit** and moves cursor to the last line.
