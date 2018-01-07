@@ -1,5 +1,7 @@
 This section describes how to install the *native messaging host* application which acts as a proxy between the browser (extension) and the editor.
 
+**Note, Windows platform is not supported.**
+
 # Download the Project
 
 Open a terminal emulator and run the following commands.
