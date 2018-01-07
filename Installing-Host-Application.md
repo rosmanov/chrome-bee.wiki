@@ -35,6 +35,7 @@ Saved cache into /home/ruslan/src/chrome-bee/host/vars.cache.sh
 Installed host application into '/home/ruslan/usr/lib/chrome-bee/beectl'
 Installed Chrome manifest into '/home/ruslan/.config/google-chrome/NativeMessagingHosts/com.ruslan_osmanov.bee.json'
 Installed Firefox manifest into '/home/ruslan/.mozilla/native-messaging-hosts/com.ruslan_osmanov.bee.json'
+
 ```
 
 ## System-wide Installation
@@ -48,7 +49,7 @@ sudo ./host/install.sh /usr/local/chrome-bee
 Sample output:
 ```text
 Saved cache into /home/ruslan/src/chrome-bee/host/vars.cache.sh
-Installed host application into '/opt/osmanov/WebExtensions/beectl'
+Installed host application into '/usr/local/chrome-bee/beectl'
 Installed Chrome manifest into '/etc/opt/chrome/native-messaging-hosts/com.ruslan_osmanov.bee.json'
 Installed Firefox manifest into '/usr/lib/mozilla/native-messaging-hosts/com.ruslan_osmanov.bee.json'
 ```
