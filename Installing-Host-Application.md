@@ -1,4 +1,4 @@
-This section describes how to install the *native messaging host* application which acts as a proxy between the browser and the extension.
+This section describes how to install the *native messaging host* application which acts as a proxy between the browser (extension) and the editor.
 
 # Download the Project
 
