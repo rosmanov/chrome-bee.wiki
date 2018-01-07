@@ -39,10 +39,10 @@ Installed Firefox manifest into '/home/ruslan/.mozilla/native-messaging-hosts/co
 
 ## System-wide Installation
 
-For **system-wide** installation run the following comand on behalf of superuser (`root`), e.g.:
+For **system-wide** installation run the following command on behalf of superuser (`root`), e.g.:
 
 ```text
-sudo ./host/install.sh
+sudo ./host/install.sh /usr/local/chrome-bee
 ```
 
 Sample output:
