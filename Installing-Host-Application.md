@@ -1,8 +1,14 @@
 This section describes how to install the *native messaging host* application which acts as a proxy between the browser (extension) and the editor.
 
-**Note, Windows platform is not supported.**
+# BeeCtl
 
-# Download the Project
+Follow [instructions on the main page of the repository](https://github.com/rosmanov/bee-host).
+
+# Python Script
+
+Use Python script if, for some reason, you can't or don't want to install BeeCtl. On macos, however, Python version is the only option.
+
+## Download the Project
 
 Open a terminal emulator and run the following commands.
 
@@ -19,9 +25,9 @@ wget -q -O - https://github.com/rosmanov/chrome-bee/archive/master.tar.gz | \
   tar xzvf - --strip-components 1
 ```
 
-# Run Installation Script
+## Run Installation Script
 
-## Local Installation
+### Local Installation
 
 In order to install the host application **for the current user** run the following command:
 
@@ -38,7 +44,7 @@ Installed Firefox manifest into '/home/ruslan/.mozilla/native-messaging-hosts/co
 
 ```
 
-## System-wide Installation
+### System-wide Installation
 
 For **system-wide** installation run the following command on behalf of superuser (`root`), e.g.:
 
