@@ -1,5 +1,9 @@
 This section describes how to configure the Chrome browser extension after installation.
 
+## Demo
+
+[Youtube video](https://youtu.be/c525kDIYws0)
+
 ## Keyboard Shortcut
 
 Open **Keyboard Shortcuts for Extensions and Apps** window in one of the following ways:
@@ -21,3 +25,4 @@ Open extension options by clicking on the "Options" button:
 [[https://github.com/rosmanov/chrome-bee/blob/master/img/wiki/chrome-options.png|alt=Options]]
 
 Enter a shell command to open the editor, then close the popup window.
+
