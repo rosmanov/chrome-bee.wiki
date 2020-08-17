@@ -26,10 +26,6 @@ Enter a shell command to open the editor, then close the popup window.
 
 # Firefox 57+
 
-## Keyboard Shortcut
-
-At the time of writing Firefox did not support configuring custom keyboard shortcuts. If there is still no interface for changing shortcuts, use the default <kbd>Ctrl</kbd>+<kbd>E</kbd>.
-
 ## Editor Command
 
 Open extensions (add-ons) tab: `about:addons`. Locate the Bee extension:
@@ -42,8 +38,16 @@ Open extension options by clicking on "Preferences" button:
 
 Enter a shell command to open the editor, then close preferences.
 
-# Command Examples
+### Command Examples
 
 - `gvim -f` opens GUI version of the [**Vim**](https://vim.sourceforge.io/) editor (**gVim**).
 - `gvim -f -c 'set ft=markdown'` opens **gVim** and sets `markdown` filetype.
 - `gedit +` opens **Gedit** and moves cursor to the last line.
+
+## Keyboard Shortcut
+
+On extension's page (`about:addons`), there is a "gear" (settings) button. Click on that button and choose *"Manage extension shortcuts"*:
+
+[[https://github.com/rosmanov/chrome-bee/blob/master/img/wiki/firefox-manage-shortcuts.png|alt=Manage extension shortcuts]]
+
+Then locate the Bee extension in the list and assign a shortcut, e.g. <code>Ctrl + E</code>.
