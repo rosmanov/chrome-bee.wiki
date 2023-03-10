@@ -1,5 +1,7 @@
 This section describes how to configure the Chrome browser extension after installation.
 
+**:warning: Note that the browser extension will not work without [installing the host application](https://github.com/rosmanov/chrome-bee#host-application).**
+
 ## Demo
 
 [Youtube video](https://youtu.be/c525kDIYws0)
