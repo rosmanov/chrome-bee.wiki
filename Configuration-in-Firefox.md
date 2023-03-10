@@ -1,5 +1,7 @@
 This section describes how to configure the Firefox browser extension after installation.
 
+**:warning: Note that the browser extension will not work without [installing the host application](https://github.com/rosmanov/chrome-bee#host-application).**
+
 ## Editor Command
 
 Open extensions (add-ons) tab: `about:addons`. Locate the Bee extension:
