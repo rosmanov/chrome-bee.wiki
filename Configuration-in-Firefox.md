@@ -23,6 +23,7 @@ Most GUI editors require an extra flag to stay in the foreground. Terminal edito
 | Editor | Command |
 |--------|---------|
 | GVim | `gvim -f` (or `gvim --nofork`) |
+| Neovim Qt           | `nvim-qt --nofork`                                          |
 | Sublime Text | `subl --wait` (or `/usr/bin/subl --wait`) |
 | VS Code | `code --wait` |
 | VSCodium | `codium --wait` |
@@ -32,7 +33,6 @@ Most GUI editors require an extra flag to stay in the foreground. Terminal edito
 | Atom *(deprecated)* | `atom --wait` |
 | TextEdit (macOS) | `open -W -a TextEdit` |
 | Notepad++ (Windows) | `notepad++` *(waits only when no instance is already open)* |
-| vim / nvim / nano / hx | `vim` / `nvim` / `nano` / `hx` *(no flag needed)* |
 
 ### Command Examples
 
