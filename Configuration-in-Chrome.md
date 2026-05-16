@@ -28,3 +28,22 @@ Open extension options by clicking on the "Options" button:
 
 Enter a shell command to open the editor, then close the popup window.
 
+### No-Fork / Wait Flag
+
+:warning: **The editor command must not fork** (i.e., must not detach and return immediately). Bee waits for the editor process to exit before reading the updated text back into the browser. If the editor forks into the background, Bee reads the file before any edits are saved.
+
+Most GUI editors require an extra flag to stay in the foreground. Terminal editors (Vim, Neovim, Nano, Helix, Micro, etc.) do not fork and work without any extra flag.
+
+| Editor | Command |
+|--------|---------|
+| GVim | `gvim -f` (or `gvim --nofork`) |
+| Sublime Text | `subl --wait` (or `/usr/bin/subl --wait`) |
+| VS Code | `code --wait` |
+| VSCodium | `codium --wait` |
+| Kate | `kate --block` |
+| Geany | `geany --new-instance` |
+| Emacs (client) | `emacsclient -c` |
+| Atom *(deprecated)* | `atom --wait` |
+| TextEdit (macOS) | `open -W -a TextEdit` |
+| Notepad++ (Windows) | `notepad++` *(waits only when no instance is already open)* |
+| vim / nvim / nano / hx | `vim` / `nvim` / `nano` / `hx` *(no flag needed)* |
